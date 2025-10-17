@@ -1,0 +1,394 @@
+[
+  {
+    "id": 1,
+    "question": "What is the main function of an Operating System?",
+    "options": [
+      "To provide internet access",
+      "To compile user programs",
+      "To control hardware and software resources",
+      "To run antivirus"
+    ],
+    "correct_option_id": 2,
+    "explanation": "The OS acts as an interface between the user and computer hardware.",
+    "sendquiz_time": "13:15:00"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is NOT a function of an Operating System?",
+    "options": [
+      "File Management",
+      "Compilation",
+      "Memory Management",
+      "Process Management"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Compilation is done by a compiler, not the OS.",
+    "sendquiz_time": "13:15:30"
+  },
+  {
+    "id": 3,
+    "question": "Which part of an Operating System interacts directly with hardware?",
+    "options": [
+      "File System",
+      "Shell",
+      "Command Interpreter",
+      "Kernel"
+    ],
+    "correct_option_id": 3,
+    "explanation": "The kernel manages hardware resources directly.",
+    "sendquiz_time": "13:16:00"
+  },
+  {
+    "id": 4,
+    "question": "Which of these is an example of a multi-user OS?",
+    "options": [
+      "Android",
+      "Windows 95",
+      "UNIX",
+      "MS-DOS"
+    ],
+    "correct_option_id": 2,
+    "explanation": "UNIX supports multiple users at a time.",
+    "sendquiz_time": "13:16:30"
+  },
+  {
+    "id": 5,
+    "question": "Which scheduling algorithm may lead to starvation?",
+    "options": [
+      "Round Robin",
+      "Shortest Job Next",
+      "Priority Scheduling",
+      "First Come First Serve"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Low priority processes may wait indefinitely in priority scheduling.",
+    "sendquiz_time": "13:17:00"
+  },
+  {
+    "id": 6,
+    "question": "Which is a non-preemptive scheduling algorithm?",
+    "options": [
+      "Priority (Preemptive)",
+      "SJF",
+      "Round Robin",
+      "FCFS"
+    ],
+    "correct_option_id": 3,
+    "explanation": "FCFS runs processes until completion without preemption.",
+    "sendquiz_time": "13:17:30"
+  },
+  {
+    "id": 7,
+    "question": "What is a process in Operating System?",
+    "options": [
+      "A program in execution",
+      "A static program",
+      "A background file",
+      "A compiled code"
+    ],
+    "correct_option_id": 0,
+    "explanation": "A process is an active entity, unlike a passive program.",
+    "sendquiz_time": "13:18:00"
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of Process Control Block (PCB)?",
+    "options": [
+      "To manage files",
+      "To store process information",
+      "To handle interrupts",
+      "To load applications"
+    ],
+    "correct_option_id": 1,
+    "explanation": "PCB contains process ID, state, registers, and scheduling info.",
+    "sendquiz_time": "13:18:30"
+  },
+  {
+    "id": 9,
+    "question": "Which of these is not a valid process state?",
+    "options": [
+      "Executing Forever",
+      "Waiting",
+      "Running",
+      "Terminated"
+    ],
+    "correct_option_id": 0,
+    "explanation": "No such state 'Executing Forever' exists in standard process life cycle.",
+    "sendquiz_time": "13:19:00"
+  },
+  {
+    "id": 10,
+    "question": "What is a thread?",
+    "options": [
+      "A lightweight process",
+      "A hardware signal",
+      "A static instruction",
+      "A type of file"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Threads share resources of the same process; they are lightweight processes.",
+    "sendquiz_time": "13:19:30"
+  },
+  {
+    "id": 11,
+    "question": "Which memory management technique divides memory into fixed-size blocks?",
+    "options": [
+      "Segmentation",
+      "Fragmentation",
+      "Swapping",
+      "Paging"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Paging divides memory into equal-sized frames and pages.",
+    "sendquiz_time": "13:20:00"
+  },
+  {
+    "id": 12,
+    "question": "Which of these is responsible for virtual memory?",
+    "options": [
+      "Operating System",
+      "CPU",
+      "Cache",
+      "Compiler"
+    ],
+    "correct_option_id": 0,
+    "explanation": "The OS uses paging and segmentation to create virtual memory.",
+    "sendquiz_time": "13:20:30"
+  },
+  {
+    "id": 13,
+    "question": "Thrashing occurs when:",
+    "options": [
+      "CPU overheats",
+      "Too much paging happens",
+      "Too many threads run",
+      "Disk crashes"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Excessive page swapping reduces CPU performance leading to thrashing.",
+    "sendquiz_time": "13:21:00"
+  },
+  {
+    "id": 14,
+    "question": "What is the main objective of a scheduler?",
+    "options": [
+      "To allocate CPU time to processes",
+      "To install software",
+      "To update drivers",
+      "To increase memory"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Scheduler decides which process gets CPU next to optimize utilization.",
+    "sendquiz_time": "13:21:30"
+  },
+  {
+    "id": 15,
+    "question": "Which of the following is used to avoid deadlocks?",
+    "options": [
+      "Ignoring the problem",
+      "Recursive wait",
+      "Random resource allocation",
+      "Resource ordering"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Assigning an order to resource requests prevents circular wait.",
+    "sendquiz_time": "13:22:00"
+  },
+  {
+    "id": 16,
+    "question": "Which command in Linux is used to check current processes?",
+    "options": [
+      "grep",
+      "cat",
+      "ls",
+      "ps"
+    ],
+    "correct_option_id": 3,
+    "explanation": "The 'ps' command displays current running processes.",
+    "sendquiz_time": "13:22:30"
+  },
+  {
+    "id": 17,
+    "question": "Which of these is an example of system call?",
+    "options": [
+      "for()",
+      "open()",
+      "print()",
+      "if()"
+    ],
+    "correct_option_id": 1,
+    "explanation": "System calls like open() let user programs request kernel services.",
+    "sendquiz_time": "13:23:00"
+  },
+  {
+    "id": 18,
+    "question": "Which OS concept allows multiple users to run programs at once?",
+    "options": [
+      "Single processing",
+      "Virtual processing",
+      "Batch processing",
+      "Multitasking"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Multitasking lets multiple processes run, enabling multiple users.",
+    "sendquiz_time": "13:23:30"
+  },
+  {
+    "id": 19,
+    "question": "Which algorithm is used in memory page replacement?",
+    "options": [
+      "RR",
+      "LRU",
+      "SJF",
+      "FCFS"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Least Recently Used (LRU) replaces the least recently accessed page.",
+    "sendquiz_time": "13:24:00"
+  },
+  {
+    "id": 20,
+    "question": "What is a semaphore used for?",
+    "options": [
+      "Memory allocation",
+      "File locking",
+      "Process synchronization",
+      "Process creation"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Semaphores coordinate access to shared resources among processes.",
+    "sendquiz_time": "13:24:30"
+  },
+  {
+    "id": 21,
+    "question": "What is context switching?",
+    "options": [
+      "Disk formatting",
+      "Saving and restoring CPU state",
+      "System shutdown",
+      "Memory cleanup"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Context switch saves the state of one process and loads another.",
+    "sendquiz_time": "13:25:00"
+  },
+  {
+    "id": 22,
+    "question": "Which OS handles tasks in real-time?",
+    "options": [
+      "Linux",
+      "RTOS",
+      "Windows",
+      "UNIX"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Real-Time Operating Systems respond within fixed time constraints.",
+    "sendquiz_time": "13:25:30"
+  },
+  {
+    "id": 23,
+    "question": "Which system call is used to create a new process in UNIX?",
+    "options": [
+      "exec()",
+      "create()",
+      "new()",
+      "fork()"
+    ],
+    "correct_option_id": 3,
+    "explanation": "fork() duplicates the calling process to create a child process.",
+    "sendquiz_time": "13:26:00"
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is an example of a device driver?",
+    "options": [
+      "Shell script",
+      "Text editor",
+      "File manager",
+      "Printer driver"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Device drivers enable hardware to communicate with the OS.",
+    "sendquiz_time": "13:26:30"
+  },
+  {
+    "id": 25,
+    "question": "Which scheduling algorithm gives equal time to all processes?",
+    "options": [
+      "Priority",
+      "FIFO",
+      "Round Robin",
+      "SJF"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Round Robin assigns equal time quanta to each process.",
+    "sendquiz_time": "13:27:00"
+  },
+  {
+    "id": 26,
+    "question": "Which OS component provides user interface?",
+    "options": [
+      "BIOS",
+      "Shell",
+      "Kernel",
+      "Memory Manager"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Shell provides command-line or graphical interface for users.",
+    "sendquiz_time": "13:27:30"
+  },
+  {
+    "id": 27,
+    "question": "Which part of the OS handles file organization?",
+    "options": [
+      "Scheduler",
+      "File System",
+      "Memory Manager",
+      "Dispatcher"
+    ],
+    "correct_option_id": 1,
+    "explanation": "File system manages files, directories, and permissions.",
+    "sendquiz_time": "13:28:00"
+  },
+  {
+    "id": 28,
+    "question": "What is spooling?",
+    "options": [
+      "Storage Processing Operation List",
+      "System Process Output Line",
+      "Simultaneous Peripheral Operation On-Line",
+      "Sequential Peripheral Offline Loading"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Spooling queues jobs for peripheral devices like printers.",
+    "sendquiz_time": "13:28:30"
+  },
+  {
+    "id": 29,
+    "question": "Which of these is not an example of deadlock prevention?",
+    "options": [
+      "Resource preemption",
+      "Hold and wait allowed",
+      "Mutual exclusion removal",
+      "Resource ordering"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Allowing hold-and-wait increases the chance of deadlock.",
+    "sendquiz_time": "13:29:00"
+  },
+  {
+    "id": 30,
+    "question": "Which OS technique helps in improving CPU utilization?",
+    "options": [
+      "Manual scheduling",
+      "Multiprogramming",
+      "Idle waiting",
+      "Single tasking"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Multiprogramming runs multiple jobs to keep CPU busy and efficient.",
+    "sendquiz_time": "13:29:30"
+  }
+]
+
+

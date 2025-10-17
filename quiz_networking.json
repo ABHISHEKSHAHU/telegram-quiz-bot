@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "question": "What is the main purpose of a Computer Network?",
+    "options": [
+      "To share resources and information",
+      "To increase CPU speed",
+      "To compile programs",
+      "To store data permanently"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Computer networks enable resource sharing, communication, and information exchange between connected devices.",
+    "sendquiz_time": "15:00:00"
+  },
+  {
+    "id": 2,
+    "question": "Which topology connects all devices to a central hub?",
+    "options": [
+      "Ring Topology",
+      "Star Topology",
+      "Bus Topology",
+      "Mesh Topology"
+    ],
+    "correct_option_id": 1,
+    "explanation": "In star topology, all devices are connected to a central hub or switch.",
+    "sendquiz_time": "15:00:30"
+  },
+  {
+    "id": 3,
+    "question": "Which layer of the OSI model is responsible for routing?",
+    "options": [
+      "Data Link Layer",
+      "Transport Layer",
+      "Network Layer",
+      "Physical Layer"
+    ],
+    "correct_option_id": 2,
+    "explanation": "The Network Layer (Layer 3) handles logical addressing and routing of packets.",
+    "sendquiz_time": "15:01:00"
+  },
+  {
+    "id": 4,
+    "question": "What does IP stand for?",
+    "options": [
+      "Internal Protocol",
+      "Internet Protocol",
+      "Integrated Program",
+      "Information Process"
+    ],
+    "correct_option_id": 1,
+    "explanation": "IP stands for Internet Protocol, which handles addressing and routing of packets.",
+    "sendquiz_time": "15:01:30"
+  },
+  {
+    "id": 5,
+    "question": "Which device operates at the Data Link Layer?",
+    "options": [
+      "Router",
+      "Hub",
+      "Switch",
+      "Repeater"
+    ],
+    "correct_option_id": 2,
+    "explanation": "A switch operates at Layer 2 (Data Link Layer) using MAC addresses for forwarding.",
+    "sendquiz_time": "15:02:00"
+  },
+  {
+    "id": 6,
+    "question": "What is the size of an IPv4 address?",
+    "options": [
+      "16 bits",
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "correct_option_id": 1,
+    "explanation": "IPv4 addresses are 32 bits long, typically written as four octets in decimal notation.",
+    "sendquiz_time": "15:02:30"
+  },
+  {
+    "id": 7,
+    "question": "Which protocol is used for sending emails?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "POP3"
+    ],
+    "correct_option_id": 2,
+    "explanation": "SMTP (Simple Mail Transfer Protocol) is used for sending emails from client to server.",
+    "sendquiz_time": "15:03:00"
+  },
+  {
+    "id": 8,
+    "question": "What does DNS stand for?",
+    "options": [
+      "Domain Name System",
+      "Data Network Service",
+      "Digital Number System",
+      "Direct Network Signal"
+    ],
+    "correct_option_id": 0,
+    "explanation": "DNS (Domain Name System) translates domain names to IP addresses.",
+    "sendquiz_time": "15:03:30"
+  },
+  {
+    "id": 9,
+    "question": "Which is a connectionless protocol?",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correct_option_id": 1,
+    "explanation": "UDP (User Datagram Protocol) is connectionless and does not guarantee delivery.",
+    "sendquiz_time": "15:04:00"
+  },
+  {
+    "id": 10,
+    "question": "What is the default port number for HTTP?",
+    "options": [
+      "21",
+      "25",
+      "80",
+      "443"
+    ],
+    "correct_option_id": 2,
+    "explanation": "HTTP uses port 80 by default for web communication.",
+    "sendquiz_time": "15:04:30"
+  },
+  {
+    "id": 11,
+    "question": "Which layer is responsible for error detection and correction?",
+    "options": [
+      "Physical Layer",
+      "Data Link Layer",
+      "Network Layer",
+      "Application Layer"
+    ],
+    "correct_option_id": 1,
+    "explanation": "The Data Link Layer provides error detection and correction for reliable transmission.",
+    "sendquiz_time": "15:05:00"
+  },
+  {
+    "id": 12,
+    "question": "What does MAC address stand for?",
+    "options": [
+      "Machine Access Code",
+      "Media Access Control",
+      "Memory Address Cache",
+      "Multiple Address Configuration"
+    ],
+    "correct_option_id": 1,
+    "explanation": "MAC (Media Access Control) address is a unique hardware identifier for network interfaces.",
+    "sendquiz_time": "15:05:30"
+  },
+  {
+    "id": 13,
+    "question": "Which topology has the highest reliability?",
+    "options": [
+      "Bus",
+      "Ring",
+      "Star",
+      "Mesh"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Mesh topology provides multiple paths between devices, offering highest reliability.",
+    "sendquiz_time": "15:06:00"
+  },
+  {
+    "id": 14,
+    "question": "What is the purpose of a subnet mask?",
+    "options": [
+      "To encrypt data",
+      "To identify network and host portions of an IP",
+      "To compress files",
+      "To detect viruses"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Subnet mask divides IP address into network and host portions for routing.",
+    "sendquiz_time": "15:06:30"
+  },
+  {
+    "id": 15,
+    "question": "Which protocol is used for secure web browsing?",
+    "options": [
+      "HTTP",
+      "HTTPS",
+      "FTP",
+      "SMTP"
+    ],
+    "correct_option_id": 1,
+    "explanation": "HTTPS (HTTP Secure) uses SSL/TLS encryption for secure web communication.",
+    "sendquiz_time": "15:07:00"
+  },
+  {
+    "id": 16,
+    "question": "How many layers are there in the OSI model?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_option_id": 2,
+    "explanation": "The OSI model has 7 layers from Physical to Application layer.",
+    "sendquiz_time": "15:07:30"
+  },
+  {
+    "id": 17,
+    "question": "Which device connects different networks and routes packets?",
+    "options": [
+      "Switch",
+      "Hub",
+      "Router",
+      "Modem"
+    ],
+    "correct_option_id": 2,
+    "explanation": "A router connects multiple networks and routes packets based on IP addresses.",
+    "sendquiz_time": "15:08:00"
+  },
+  {
+    "id": 18,
+    "question": "What does FTP stand for?",
+    "options": [
+      "File Transfer Protocol",
+      "Fast Transmission Process",
+      "Folder Transfer Path",
+      "File Tracking Program"
+    ],
+    "correct_option_id": 0,
+    "explanation": "FTP (File Transfer Protocol) is used for transferring files between systems.",
+    "sendquiz_time": "15:08:30"
+  },
+  {
+    "id": 19,
+    "question": "Which class of IP address is used for large networks?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "correct_option_id": 0,
+    "explanation": "Class A addresses (1.0.0.0 to 126.0.0.0) support the largest number of hosts.",
+    "sendquiz_time": "15:09:00"
+  },
+  {
+    "id": 20,
+    "question": "What is the full form of LAN?",
+    "options": [
+      "Large Area Network",
+      "Local Area Network",
+      "Long Access Network",
+      "Limited Application Network"
+    ],
+    "correct_option_id": 1,
+    "explanation": "LAN (Local Area Network) covers a small geographical area like an office or building.",
+    "sendquiz_time": "15:09:30"
+  },
+  {
+    "id": 21,
+    "question": "Which protocol is used to obtain an IP address automatically?",
+    "options": [
+      "DNS",
+      "DHCP",
+      "ARP",
+      "ICMP"
+    ],
+    "correct_option_id": 1,
+    "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses to devices.",
+    "sendquiz_time": "15:10:00"
+  },
+  {
+    "id": 22,
+    "question": "What is the function of ARP?",
+    "options": [
+      "To convert IP to MAC address",
+      "To send emails",
+      "To compress data",
+      "To encrypt passwords"
+    ],
+    "correct_option_id": 0,
+    "explanation": "ARP (Address Resolution Protocol) maps IP addresses to MAC addresses.",
+    "sendquiz_time": "15:10:30"
+  },
+  {
+    "id": 23,
+    "question": "Which transmission medium has the highest bandwidth?",
+    "options": [
+      "Coaxial cable",
+      "Twisted pair",
+      "Fiber optic cable",
+      "Radio waves"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Fiber optic cables use light signals and provide the highest bandwidth.",
+    "sendquiz_time": "15:11:00"
+  },
+  {
+    "id": 24,
+    "question": "What does WAN stand for?",
+    "options": [
+      "Wide Area Network",
+      "Wireless Access Network",
+      "World Application Network",
+      "Web Access Node"
+    ],
+    "correct_option_id": 0,
+    "explanation": "WAN (Wide Area Network) covers large geographical areas, often connecting multiple LANs.",
+    "sendquiz_time": "15:11:30"
+  },
+  {
+    "id": 25,
+    "question": "Which protocol is used to test network connectivity?",
+    "options": [
+      "HTTP",
+      "ICMP",
+      "SMTP",
+      "FTP"
+    ],
+    "correct_option_id": 1,
+    "explanation": "ICMP (Internet Control Message Protocol) is used by ping command to test connectivity.",
+    "sendquiz_time": "15:12:00"
+  },
+  {
+    "id": 26,
+    "question": "What is the size of an IPv6 address?",
+    "options": [
+      "32 bits",
+      "64 bits",
+      "128 bits",
+      "256 bits"
+    ],
+    "correct_option_id": 2,
+    "explanation": "IPv6 addresses are 128 bits long, providing a much larger address space than IPv4.",
+    "sendquiz_time": "15:12:30"
+  },
+  {
+    "id": 27,
+    "question": "Which layer of TCP/IP model corresponds to OSI's Network layer?",
+    "options": [
+      "Network Access Layer",
+      "Internet Layer",
+      "Transport Layer",
+      "Application Layer"
+    ],
+    "correct_option_id": 1,
+    "explanation": "The Internet Layer in TCP/IP corresponds to the Network Layer in OSI model.",
+    "sendquiz_time": "15:13:00"
+  },
+  {
+    "id": 28,
+    "question": "What is a firewall used for?",
+    "options": [
+      "To increase internet speed",
+      "To protect network from unauthorized access",
+      "To store data",
+      "To compress files"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A firewall monitors and controls incoming and outgoing network traffic for security.",
+    "sendquiz_time": "15:13:30"
+  },
+  {
+    "id": 29,
+    "question": "Which is NOT a type of network cable?",
+    "options": [
+      "Coaxial",
+      "Twisted Pair",
+      "Fiber Optic",
+      "Binary Cable"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Binary Cable is not a real type of network cable; the others are standard transmission media.",
+    "sendquiz_time": "15:14:00"
+  },
+  {
+    "id": 30,
+    "question": "What is the main advantage of TCP over UDP?",
+    "options": [
+      "Higher speed",
+      "Reliable data delivery",
+      "Less overhead",
+      "Broadcast support"
+    ],
+    "correct_option_id": 1,
+    "explanation": "TCP provides reliable, connection-oriented delivery with error checking and acknowledgments.",
+    "sendquiz_time": "15:14:30"
+  }
+]

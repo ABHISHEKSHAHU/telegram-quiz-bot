@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "question": "What does DBMS stand for?",
+    "options": [
+      "Data Basic Management System",
+      "Database Management System",
+      "Digital Base Management Service",
+      "Data Binary Management System"
+    ],
+    "correct_option_id": 1,
+    "explanation": "DBMS stands for Database Management System, which is software for managing databases.",
+    "sendquiz_time": "21:00:00"
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is NOT a type of database model?",
+    "options": [
+      "Hierarchical",
+      "Network",
+      "Relational",
+      "Sequential"
+    ],
+    "correct_option_id": 3,
+    "explanation": "Sequential is not a database model. The main models are Hierarchical, Network, Relational, and Object-Oriented.",
+    "sendquiz_time": "21:00:30"
+  },
+  {
+    "id": 3,
+    "question": "What is a primary key?",
+    "options": [
+      "A key that opens the database",
+      "A unique identifier for each record in a table",
+      "A key used for encryption",
+      "A foreign key reference"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A primary key uniquely identifies each record in a table and cannot contain NULL values.",
+    "sendquiz_time": "21:01:00"
+  },
+  {
+    "id": 4,
+    "question": "Which SQL command is used to retrieve data from a database?",
+    "options": [
+      "GET",
+      "SELECT",
+      "RETRIEVE",
+      "FETCH"
+    ],
+    "correct_option_id": 1,
+    "explanation": "SELECT is the SQL command used to query and retrieve data from database tables.",
+    "sendquiz_time": "21:01:30"
+  },
+  {
+    "id": 5,
+    "question": "What is normalization in DBMS?",
+    "options": [
+      "Backing up data",
+      "Organizing data to reduce redundancy",
+      "Encrypting data",
+      "Sorting data alphabetically"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Normalization is the process of organizing data to minimize redundancy and dependency.",
+    "sendquiz_time": "21:02:00"
+  },
+  {
+    "id": 6,
+    "question": "Which normal form removes partial dependencies?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Second Normal Form (2NF) eliminates partial dependencies on the primary key.",
+    "sendquiz_time": "21:02:30"
+  },
+  {
+    "id": 7,
+    "question": "What is a foreign key?",
+    "options": [
+      "A key from another country",
+      "A key that references primary key of another table",
+      "A duplicate primary key",
+      "An encrypted key"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A foreign key is a field that references the primary key of another table, establishing relationships.",
+    "sendquiz_time": "21:03:00"
+  },
+  {
+    "id": 8,
+    "question": "Which command is used to delete a table in SQL?",
+    "options": [
+      "DELETE TABLE",
+      "REMOVE TABLE",
+      "DROP TABLE",
+      "CLEAR TABLE"
+    ],
+    "correct_option_id": 2,
+    "explanation": "DROP TABLE command permanently removes a table and its data from the database.",
+    "sendquiz_time": "21:03:30"
+  },
+  {
+    "id": 9,
+    "question": "What does ACID stand for in database transactions?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Integration, Data",
+      "Automatic, Concurrent, Independent, Direct",
+      "All, Create, Insert, Delete"
+    ],
+    "correct_option_id": 0,
+    "explanation": "ACID properties ensure reliable database transactions: Atomicity, Consistency, Isolation, and Durability.",
+    "sendquiz_time": "21:04:00"
+  },
+  {
+    "id": 10,
+    "question": "Which SQL clause is used to filter records?",
+    "options": [
+      "FILTER",
+      "WHERE",
+      "HAVING",
+      "SELECT"
+    ],
+    "correct_option_id": 1,
+    "explanation": "WHERE clause is used to filter records based on specified conditions in SQL queries.",
+    "sendquiz_time": "21:04:30"
+  },
+  {
+    "id": 11,
+    "question": "What is a view in DBMS?",
+    "options": [
+      "A physical table",
+      "A virtual table based on a query",
+      "A backup copy",
+      "A database schema"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A view is a virtual table created by a query that shows selected data from one or more tables.",
+    "sendquiz_time": "21:05:00"
+  },
+  {
+    "id": 12,
+    "question": "Which type of JOIN returns all records from both tables?",
+    "options": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "FULL OUTER JOIN"
+    ],
+    "correct_option_id": 3,
+    "explanation": "FULL OUTER JOIN returns all records from both tables, with NULL for non-matching records.",
+    "sendquiz_time": "21:05:30"
+  },
+  {
+    "id": 13,
+    "question": "What is the purpose of an index in a database?",
+    "options": [
+      "To encrypt data",
+      "To speed up data retrieval",
+      "To delete records",
+      "To create backups"
+    ],
+    "correct_option_id": 1,
+    "explanation": "An index improves query performance by allowing faster data retrieval operations.",
+    "sendquiz_time": "21:06:00"
+  },
+  {
+    "id": 14,
+    "question": "Which SQL command is used to modify existing data?",
+    "options": [
+      "MODIFY",
+      "CHANGE",
+      "UPDATE",
+      "ALTER"
+    ],
+    "correct_option_id": 2,
+    "explanation": "UPDATE command is used to modify existing records in a table.",
+    "sendquiz_time": "21:06:30"
+  },
+  {
+    "id": 15,
+    "question": "What is a composite key?",
+    "options": [
+      "A key made of plastic",
+      "A primary key formed by combining two or more columns",
+      "A foreign key",
+      "An encrypted key"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A composite key uses multiple columns together to uniquely identify records.",
+    "sendquiz_time": "21:07:00"
+  },
+  {
+    "id": 16,
+    "question": "Which command is used to add new records to a table?",
+    "options": [
+      "ADD",
+      "INSERT",
+      "APPEND",
+      "CREATE"
+    ],
+    "correct_option_id": 1,
+    "explanation": "INSERT command is used to add new rows of data into a table.",
+    "sendquiz_time": "21:07:30"
+  },
+  {
+    "id": 17,
+    "question": "What is data redundancy?",
+    "options": [
+      "Backup of data",
+      "Duplication of data",
+      "Encryption of data",
+      "Compression of data"
+    ],
+    "correct_option_id": 1,
+    "explanation": "Data redundancy refers to unnecessary duplication of data, which normalization aims to reduce.",
+    "sendquiz_time": "21:08:00"
+  },
+  {
+    "id": 18,
+    "question": "Which SQL function returns the number of rows?",
+    "options": [
+      "SUM()",
+      "COUNT()",
+      "TOTAL()",
+      "NUMBER()"
+    ],
+    "correct_option_id": 1,
+    "explanation": "COUNT() function returns the number of rows that match a specified condition.",
+    "sendquiz_time": "21:08:30"
+  },
+  {
+    "id": 19,
+    "question": "What is a trigger in DBMS?",
+    "options": [
+      "A type of query",
+      "A stored procedure that automatically executes on certain events",
+      "A primary key",
+      "A backup command"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A trigger is a stored procedure that automatically runs when specific database events occur.",
+    "sendquiz_time": "21:09:00"
+  },
+  {
+    "id": 20,
+    "question": "Which normal form is considered the highest practical level?",
+    "options": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "4NF"
+    ],
+    "correct_option_id": 2,
+    "explanation": "Third Normal Form (3NF) is generally considered sufficient for most practical database designs.",
+    "sendquiz_time": "21:09:30"
+  },
+  {
+    "id": 21,
+    "question": "What does DDL stand for?",
+    "options": [
+      "Data Definition Language",
+      "Data Deletion Language",
+      "Database Design Language",
+      "Data Display Language"
+    ],
+    "correct_option_id": 0,
+    "explanation": "DDL (Data Definition Language) includes commands like CREATE, ALTER, and DROP for defining database structure.",
+    "sendquiz_time": "21:10:00"
+  },
+  {
+    "id": 22,
+    "question": "Which SQL clause is used with aggregate functions to filter groups?",
+    "options": [
+      "WHERE",
+      "FILTER",
+      "HAVING",
+      "GROUP"
+    ],
+    "correct_option_id": 2,
+    "explanation": "HAVING clause filters groups after GROUP BY, while WHERE filters individual rows.",
+    "sendquiz_time": "21:10:30"
+  },
+  {
+    "id": 23,
+    "question": "What is a candidate key?",
+    "options": [
+      "A key waiting to be selected",
+      "A column that can uniquely identify records",
+      "A foreign key",
+      "A temporary key"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A candidate key is any column or set of columns that can uniquely identify records in a table.",
+    "sendquiz_time": "21:11:00"
+  },
+  {
+    "id": 24,
+    "question": "Which command is used to remove specific records from a table?",
+    "options": [
+      "REMOVE",
+      "DELETE",
+      "DROP",
+      "CLEAR"
+    ],
+    "correct_option_id": 1,
+    "explanation": "DELETE command removes specific rows from a table based on conditions.",
+    "sendquiz_time": "21:11:30"
+  },
+  {
+    "id": 25,
+    "question": "What is the purpose of the COMMIT command?",
+    "options": [
+      "To start a transaction",
+      "To save changes permanently",
+      "To delete data",
+      "To create a table"
+    ],
+    "correct_option_id": 1,
+    "explanation": "COMMIT saves all changes made during the current transaction permanently to the database.",
+    "sendquiz_time": "21:12:00"
+  },
+  {
+    "id": 26,
+    "question": "What does DML stand for?",
+    "options": [
+      "Data Manipulation Language",
+      "Data Management Language",
+      "Database Modification Language",
+      "Data Modeling Language"
+    ],
+    "correct_option_id": 0,
+    "explanation": "DML (Data Manipulation Language) includes commands like SELECT, INSERT, UPDATE, and DELETE.",
+    "sendquiz_time": "21:12:30"
+  },
+  {
+    "id": 27,
+    "question": "Which constraint ensures that a column cannot have NULL values?",
+    "options": [
+      "UNIQUE",
+      "CHECK",
+      "NOT NULL",
+      "DEFAULT"
+    ],
+    "correct_option_id": 2,
+    "explanation": "NOT NULL constraint ensures that a column must always contain a value.",
+    "sendquiz_time": "21:13:00"
+  },
+  {
+    "id": 28,
+    "question": "What is a stored procedure?",
+    "options": [
+      "A backup file",
+      "A precompiled set of SQL statements",
+      "A type of table",
+      "A database schema"
+    ],
+    "correct_option_id": 1,
+    "explanation": "A stored procedure is a prepared SQL code that can be saved and reused multiple times.",
+    "sendquiz_time": "21:13:30"
+  },
+  {
+    "id": 29,
+    "question": "Which SQL command is used to undo changes?",
+    "options": [
+      "UNDO",
+      "REVERSE",
+      "ROLLBACK",
+      "CANCEL"
+    ],
+    "correct_option_id": 2,
+    "explanation": "ROLLBACK command undoes all changes made in the current transaction.",
+    "sendquiz_time": "21:14:00"
+  },
+  {
+    "id": 30,
+    "question": "What is the main advantage of using DBMS over file systems?",
+    "options": [
+      "Faster processing",
+      "Data independence and reduced redundancy",
+      "Smaller file size",
+      "Better graphics"
+    ],
+    "correct_option_id": 1,
+    "explanation": "DBMS provides data independence, reduces redundancy, ensures data integrity, and supports concurrent access.",
+    "sendquiz_time": "21:14:30"
+  }
+]
